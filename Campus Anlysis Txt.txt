@@ -1,0 +1,130 @@
+   sl_no gender  ssc_p    ssc_b  ...  specialisation  mba_p      status    salary
+0      1      M  67.00   Others  ...          Mkt&HR  58.80      Placed  270000.0
+1      2      M  79.33  Central  ...         Mkt&Fin  66.28      Placed  200000.0
+2      3      M  65.00  Central  ...         Mkt&Fin  57.80      Placed  250000.0
+3      4      M  56.00  Central  ...          Mkt&HR  59.43  Not Placed       NaN
+4      5      M  85.80  Central  ...         Mkt&Fin  55.50      Placed  425000.0
+
+[5 rows x 15 columns]
+
+Dataset Info:
+
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 215 entries, 0 to 214
+Data columns (total 15 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   sl_no           215 non-null    int64  
+ 1   gender          215 non-null    object 
+ 2   ssc_p           215 non-null    float64
+ 3   ssc_b           215 non-null    object 
+ 4   hsc_p           215 non-null    float64
+ 5   hsc_b           215 non-null    object 
+ 6   hsc_s           215 non-null    object 
+ 7   degree_p        215 non-null    float64
+ 8   degree_t        215 non-null    object 
+ 9   workex          215 non-null    object 
+ 10  etest_p         215 non-null    float64
+ 11  specialisation  215 non-null    object 
+ 12  mba_p           215 non-null    float64
+ 13  status          215 non-null    object 
+ 14  salary          148 non-null    float64
+dtypes: float64(6), int64(1), object(8)
+memory usage: 25.3+ KB
+None
+
+Missing Values:
+ sl_no              0
+gender             0
+ssc_p              0
+ssc_b              0
+hsc_p              0
+hsc_b              0
+hsc_s              0
+degree_p           0
+degree_t           0
+workex             0
+etest_p            0
+specialisation     0
+mba_p              0
+status             0
+salary            67
+dtype: int64
+
+Placement Count:
+ status
+Placed        148
+Not Placed     67
+Name: count, dtype: int64
+
+Chi-square Test for gender vs Placement Status:
+Chi2 = 1.382, p-value = 0.2398
+-- gender does not significantly affect placement.
+
+Chi-square Test for workex vs Placement Status:
+Chi2 = 15.154, p-value = 0.0001
+-> workex significantly affects placement.
+
+Chi-square Test for specialisation vs Placement Status:
+Chi2 = 12.440, p-value = 0.0004
+-> specialisation significantly affects placement.
+
+T-test for ssc_p between placed and not placed:
+t = 11.173, p = 0.0000
+-> ssc_p percentage significantly impacts placement.
+
+T-test for hsc_p between placed and not placed:
+t = 8.231, p = 0.0000
+-> hsc_p percentage significantly impacts placement.
+
+T-test for degree_p between placed and not placed:
+t = 7.982, p = 0.0000
+-> degree_p percentage significantly impacts placement.
+
+T-test for etest_p between placed and not placed:
+t = 1.878, p = 0.0617
+-- etest_p percentage does not significantly impact placement.
+
+T-test for mba_p between placed and not placed:
+t = 1.126, p = 0.2614
+-- mba_p percentage does not significantly impact placement.
+
+Placement Rate by Specialization:
+ specialisation
+Mkt&Fin    0.791667
+Mkt&HR     0.557895
+Name: status_bin, dtype: float64
+
+📊 Summary Insights:
+
+1 Factors like Work Experience and MBA Specialization are often significant in placement.
+2 Higher percentages in SSC, HSC, and Degree generally improve placement chances (if t-test shows significance).
+3 MBA Specialization with higher placement rate = more in corporate demand.
+4 You can mention the significant factors (p < 0.05) in your presentation.
+
+
+✅ Analysis Complete! Ready for Presentation 
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 215 entries, 0 to 214
+Data columns (total 15 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   sl_no           215 non-null    int64  
+ 1   gender          215 non-null    object 
+ 2   ssc_p           215 non-null    float64
+ 3   ssc_b           215 non-null    object 
+ 4   hsc_p           215 non-null    float64
+ 5   hsc_b           215 non-null    object 
+ 6   hsc_s           215 non-null    object 
+ 7   degree_p        215 non-null    float64
+ 8   degree_t        215 non-null    object 
+ 9   workex          215 non-null    object 
+ 10  etest_p         215 non-null    float64
+ 11  specialisation  215 non-null    object 
+ 12  mba_p           215 non-null    float64
+ 13  status          215 non-null    object 
+ 14  salary          148 non-null    float64
+dtypes: float64(6), int64(1), object(8)
+memory usage: 25.3+ KB
+
+Process finished with exit code 0
